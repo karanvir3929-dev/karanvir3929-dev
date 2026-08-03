@@ -1,7 +1,7 @@
-# Hii 👋 I'm Ankita Parihar
+# Hi 👋 i'm Karanvir Singh
 
 ## 👩‍💻 About Me
-- 🎓 M.Tech Graduate in Computer Science & Engineering  
+- pursuing bachelor's degree in   
 - 🌱 Currently exploring **Cybersecurity**, **Machine Learning**, and **Q  
 - 💻 Skil
 - 📊 Passionate about Research & Development  
